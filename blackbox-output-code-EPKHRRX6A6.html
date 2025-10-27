@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos Profissionalizantes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Cursos Profissionalizantes Online</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#inscricao">Inscrição</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Bem-vindo aos Nossos Cursos</h2>
+        <p>Aprenda habilidades práticas para o mercado de trabalho. Cursos online e acessíveis.</p>
+        <img src="banner.jpg" alt="Banner de cursos" style="width:100%; max-width:800px;">
+    </section>
+
+    <section id="cursos">
+        <h2>Nossos Cursos</h2>
+        <div class="curso">
+            <h3>Eletricista Residencial</h3>
+            <p>Duração: 3 meses. Aprenda instalação elétrica segura.</p>
+            <button onclick="inscrever('Eletricista')">Inscrever-se</button>
+        </div>
+        <div class="curso">
+            <h3>Programação Web</h3>
+            <p>Duração: 4 meses. Domine HTML, CSS e JavaScript.</p>
+            <button onclick="inscrever('Programação')">Inscrever-se</button>
+        </div>
+        <!-- Adicione mais cursos aqui -->
+    </section>
+
+    <section id="inscricao">
+        <h2>Formulário de Inscrição</h2>
+        <form id="form-inscricao">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <label for="curso">Curso Escolhido:</label>
+            <select id="curso">
+                <option>Eletricista Residencial</option>
+                <option>Programação Web</option>
+            </select>
+            <button type="submit">Enviar Inscrição</button>
+        </form>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Email: contato@cursosprof.com</p>
+        <p>Telefone: (11) 9999-9999</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Cursos Profissionalizantes. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
